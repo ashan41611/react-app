@@ -1,0 +1,44 @@
+:root {
+  --primary-color: #40CECE;
+    --primary-gradient: linear-gradient(90deg, #39ABEA, #42D0D0, #40CECE);
+  --white-color: #ffffff;
+  --black-color: #232323;
+  --text-color: #4b5563;
+  --pending-color: #0084ff;
+  --inprocess-color: #f40000;
+  --active-color: #07c86b;
+  --light-color: #8fcfcc54;
+  --body-color: #ffffff6e;
+  --light-bg: #00b0ab1a;
+  --gray-color: #6C7278;
+  --box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.02), 0px 0px 2px rgba(0, 0, 0, 0.05),
+    0px 1px 4px rgba(0, 0, 0, 0.08);
+  --icon-color: #232323;
+  --moon-color: #232323;
+  --sun-color: #ffcc00;
+  --bell-color: #caad38;
+  --fullscreen-color: #007bff;
+  --fullscreen-exit-color: #ff0000;
+  --table-color: #ffffff;
+  --table-header: #f5f6fa;
+}
+
+[data-theme="dark"] {
+  --primary-color: #252775;
+  --white-color: #ffffff;
+  --table-color: #1e1e1e;
+  --table-header: #fbfbfb5c;
+  --text-color: #ffffff;
+  --black-color: #ffffff;
+  --gray-color: #ffffff;
+  --body-color: #1e1e1e;
+  --light-bg: #1a1a1a;
+  --box-shadow: 0px 3px 5px rgba(255, 255, 255, 0.02),
+    0px 0px 2px rgba(255, 255, 255, 0.05), 0px 1px 4px rgba(255, 255, 255, 0.08);
+  --icon-color: #ffffff;
+  --moon-color: #ffffff;
+  --sun-color: #ffcc00;
+  --bell-color: #caad38;
+  --fullscreen-color: #007bff;
+  --fullscreen-exit-color: #ff0000;
+}
